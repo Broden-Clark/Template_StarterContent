@@ -1,0 +1,8 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+
+#include "FPSurvival.h"
+#include "Modules/ModuleManager.h"
+
+IMPLEMENT_PRIMARY_GAME_MODULE( FDefaultGameModuleImpl, FPSurvival, "FPSurvival" );
+
+DEFINE_LOG_CATEGORY(LogFPSurvival)
