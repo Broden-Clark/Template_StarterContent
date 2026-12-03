@@ -14,7 +14,7 @@
             "cppStandard": "c++20",
             "intelliSenseMode": "clang-arm64",
             "compileCommands": [
-                "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent.json"
+                "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent.json"
             ]
         },
         {
@@ -31,7 +31,7 @@
             "cppStandard": "c++20",
             "intelliSenseMode": "clang-arm64",
             "compileCommands": [
-                "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Default.json"
+                "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Default.json"
             ]
         }
     ],

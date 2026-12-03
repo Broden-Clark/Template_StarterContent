@@ -1,265 +1,265 @@
 [
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/Enemy.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/Enemy.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/Enemy1.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/Enemy1.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/FPSurvival.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/FPSurvival.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/FPSurvivalCameraManager.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/FPSurvivalCameraManager.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/FPSurvivalCharacter.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/FPSurvivalCharacter.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/FPSurvivalGameMode.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/FPSurvivalGameMode.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/FPSurvivalPlayerController.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/FPSurvivalPlayerController.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/FPSurvivalProjectile.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/FPSurvivalProjectile.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/FPSurvivalShooterCharacter.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/FPSurvivalShooterCharacter.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/FPSurvivalShooterWeapon.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/FPSurvivalShooterWeapon.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/GameOverW.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/GameOverW.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/PlayerHUD.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/PlayerHUD.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/RotationBounceComponent.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/RotationBounceComponent.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/TP_PickUpComponent.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/TP_PickUpComponent.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/TP_WeaponComponent.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/TP_WeaponComponent.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/Variant_Horror/HorrorCharacter.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/Variant_Horror/HorrorCharacter.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/Variant_Horror/HorrorGameMode.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/Variant_Horror/HorrorGameMode.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/Variant_Horror/HorrorPlayerController.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/Variant_Horror/HorrorPlayerController.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/Variant_Horror/UI/HorrorUI.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/Variant_Horror/UI/HorrorUI.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/Variant_Shooter/AI/EnvQueryContext_Target.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/Variant_Shooter/AI/EnvQueryContext_Target.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/Variant_Shooter/AI/ShooterAIController.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/Variant_Shooter/AI/ShooterAIController.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/Variant_Shooter/AI/ShooterNPC.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/Variant_Shooter/AI/ShooterNPC.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/Variant_Shooter/AI/ShooterNPCSpawner.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/Variant_Shooter/AI/ShooterNPCSpawner.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/Variant_Shooter/AI/ShooterStateTreeUtility.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/Variant_Shooter/AI/ShooterStateTreeUtility.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/Variant_Shooter/ShooterCharacter.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/Variant_Shooter/ShooterCharacter.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/Variant_Shooter/ShooterGameMode.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/Variant_Shooter/ShooterGameMode.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/Variant_Shooter/ShooterPlayerController.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/Variant_Shooter/ShooterPlayerController.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/Variant_Shooter/UI/ShooterBulletCounterUI.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/Variant_Shooter/UI/ShooterBulletCounterUI.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/Variant_Shooter/UI/ShooterUI.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/Variant_Shooter/UI/ShooterUI.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/Variant_Shooter/Weapons/ShooterPickup.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/Variant_Shooter/Weapons/ShooterPickup.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/Variant_Shooter/Weapons/ShooterProjectile.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/Variant_Shooter/Weapons/ShooterProjectile.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/Variant_Shooter/Weapons/ShooterWeapon.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/Variant_Shooter/Weapons/ShooterWeapon.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	},
 	{
-		"file": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Source/FPSurvival/Variant_Shooter/Weapons/ShooterWeaponHolder.cpp",
+		"file": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Source/FPSurvival/Variant_Shooter/Weapons/ShooterWeaponHolder.cpp",
 		"arguments": [
 			"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-			"@/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
+			"@/Users/brodenclark/Desktop/C++Project/Template_StarterContent/.vscode/compileCommands_Template_StarterContent/FPSurvival.0.rsp"
 		],
 		"directory": "/Users/Shared/Epic Games/UE_5.8/Engine/Source"
 	}

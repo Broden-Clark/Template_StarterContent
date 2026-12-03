@@ -37,7 +37,7 @@
 					"FPSurvival",
 					"Mac",
 					"Debug",
-					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Template_StarterContent.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -54,7 +54,7 @@
 					"FPSurvival",
 					"Mac",
 					"Debug",
-					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Template_StarterContent.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -74,7 +74,7 @@
 					"FPSurvival",
 					"Mac",
 					"Debug",
-					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Template_StarterContent.uproject",
 					"-waitmutex",
 					"-clean"
 				],
@@ -92,7 +92,7 @@
 					"FPSurvival",
 					"Mac",
 					"DebugGame",
-					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Template_StarterContent.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -109,7 +109,7 @@
 					"FPSurvival",
 					"Mac",
 					"DebugGame",
-					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Template_StarterContent.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -129,7 +129,7 @@
 					"FPSurvival",
 					"Mac",
 					"DebugGame",
-					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Template_StarterContent.uproject",
 					"-waitmutex",
 					"-clean"
 				],
@@ -147,7 +147,7 @@
 					"FPSurvival",
 					"Mac",
 					"Development",
-					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Template_StarterContent.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -164,7 +164,7 @@
 					"FPSurvival",
 					"Mac",
 					"Development",
-					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Template_StarterContent.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -184,7 +184,7 @@
 					"FPSurvival",
 					"Mac",
 					"Development",
-					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Template_StarterContent.uproject",
 					"-waitmutex",
 					"-clean"
 				],
@@ -202,7 +202,7 @@
 					"FPSurvival",
 					"Mac",
 					"Test",
-					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Template_StarterContent.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -219,7 +219,7 @@
 					"FPSurvival",
 					"Mac",
 					"Test",
-					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Template_StarterContent.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -239,7 +239,7 @@
 					"FPSurvival",
 					"Mac",
 					"Test",
-					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Template_StarterContent.uproject",
 					"-waitmutex",
 					"-clean"
 				],
@@ -257,7 +257,7 @@
 					"FPSurvival",
 					"Mac",
 					"Shipping",
-					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Template_StarterContent.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -274,7 +274,7 @@
 					"FPSurvival",
 					"Mac",
 					"Shipping",
-					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Template_StarterContent.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -294,7 +294,7 @@
 					"FPSurvival",
 					"Mac",
 					"Shipping",
-					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Template_StarterContent.uproject",
 					"-waitmutex",
 					"-clean"
 				],
@@ -312,7 +312,7 @@
 					"FPSurvivalEditor",
 					"Mac",
 					"Debug",
-					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Template_StarterContent.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -329,7 +329,7 @@
 					"FPSurvivalEditor",
 					"Mac",
 					"Debug",
-					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Template_StarterContent.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -349,7 +349,7 @@
 					"FPSurvivalEditor",
 					"Mac",
 					"Debug",
-					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Template_StarterContent.uproject",
 					"-waitmutex",
 					"-clean"
 				],
@@ -367,7 +367,7 @@
 					"FPSurvivalEditor",
 					"Mac",
 					"DebugGame",
-					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Template_StarterContent.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -384,7 +384,7 @@
 					"FPSurvivalEditor",
 					"Mac",
 					"DebugGame",
-					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Template_StarterContent.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -404,7 +404,7 @@
 					"FPSurvivalEditor",
 					"Mac",
 					"DebugGame",
-					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Template_StarterContent.uproject",
 					"-waitmutex",
 					"-clean"
 				],
@@ -422,7 +422,7 @@
 					"FPSurvivalEditor",
 					"Mac",
 					"Development",
-					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Template_StarterContent.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -439,7 +439,7 @@
 					"FPSurvivalEditor",
 					"Mac",
 					"Development",
-					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Template_StarterContent.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -459,7 +459,7 @@
 					"FPSurvivalEditor",
 					"Mac",
 					"Development",
-					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Template_StarterContent.uproject",
 					"-waitmutex",
 					"-clean"
 				],
@@ -477,7 +477,7 @@
 			{
 				"name": "Launch FPSurvival (Debug)",
 				"request": "launch",
-				"program": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Binaries/Mac/UnrealGame-Mac-Debug.app/Contents/MacOS/UnrealGame-Mac-Debug",
+				"program": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Binaries/Mac/UnrealGame-Mac-Debug.app/Contents/MacOS/UnrealGame-Mac-Debug",
 				"preLaunchTask": "FPSurvival Mac Debug Build",
 				"args": [
 				],
@@ -487,7 +487,7 @@
 			{
 				"name": "Launch FPSurvival (DebugGame)",
 				"request": "launch",
-				"program": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Binaries/Mac/UnrealGame-Mac-DebugGame.app/Contents/MacOS/UnrealGame-Mac-DebugGame",
+				"program": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Binaries/Mac/UnrealGame-Mac-DebugGame.app/Contents/MacOS/UnrealGame-Mac-DebugGame",
 				"preLaunchTask": "FPSurvival Mac DebugGame Build",
 				"args": [
 				],
@@ -497,7 +497,7 @@
 			{
 				"name": "Launch FPSurvival (Development)",
 				"request": "launch",
-				"program": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Binaries/Mac/UnrealGame.app/Contents/MacOS/UnrealGame",
+				"program": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Binaries/Mac/UnrealGame.app/Contents/MacOS/UnrealGame",
 				"preLaunchTask": "FPSurvival Mac Development Build",
 				"args": [
 				],
@@ -507,7 +507,7 @@
 			{
 				"name": "Launch FPSurvival (Test)",
 				"request": "launch",
-				"program": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Binaries/Mac/UnrealGame-Mac-Test.app/Contents/MacOS/UnrealGame-Mac-Test",
+				"program": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Binaries/Mac/UnrealGame-Mac-Test.app/Contents/MacOS/UnrealGame-Mac-Test",
 				"preLaunchTask": "FPSurvival Mac Test Build",
 				"args": [
 				],
@@ -517,7 +517,7 @@
 			{
 				"name": "Launch FPSurvival (Shipping)",
 				"request": "launch",
-				"program": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Binaries/Mac/UnrealGame-Mac-Shipping.app/Contents/MacOS/UnrealGame-Mac-Shipping",
+				"program": "/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Binaries/Mac/UnrealGame-Mac-Shipping.app/Contents/MacOS/UnrealGame-Mac-Shipping",
 				"preLaunchTask": "FPSurvival Mac Shipping Build",
 				"args": [
 				],
@@ -530,7 +530,7 @@
 				"program": "/Users/Shared/Epic Games/UE_5.8/Engine/Binaries/Mac/UnrealEditor-Mac-Debug.app/Contents/MacOS/UnrealEditor-Mac-Debug",
 				"preLaunchTask": "FPSurvivalEditor Mac Debug Build",
 				"args": [
-					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject"
+					"/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Template_StarterContent.uproject"
 				],
 				"cwd": "/Users/Shared/Epic Games/UE_5.8",
 				"type": "lldb"
@@ -541,7 +541,7 @@
 				"program": "/Users/Shared/Epic Games/UE_5.8/Engine/Binaries/Mac/UnrealEditor-Mac-DebugGame.app/Contents/MacOS/UnrealEditor-Mac-DebugGame",
 				"preLaunchTask": "FPSurvivalEditor Mac DebugGame Build",
 				"args": [
-					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject"
+					"/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Template_StarterContent.uproject"
 				],
 				"cwd": "/Users/Shared/Epic Games/UE_5.8",
 				"type": "lldb"
@@ -552,7 +552,7 @@
 				"program": "/Users/Shared/Epic Games/UE_5.8/Engine/Binaries/Mac/UnrealEditor.app/Contents/MacOS/UnrealEditor",
 				"preLaunchTask": "FPSurvivalEditor Mac Development Build",
 				"args": [
-					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject"
+					"/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Template_StarterContent.uproject"
 				],
 				"cwd": "/Users/Shared/Epic Games/UE_5.8",
 				"type": "lldb"
@@ -566,7 +566,7 @@
 				"args": [
 					"-projectfiles",
 					"-vscode",
-					"-project=/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"-project=/Users/brodenclark/Desktop/C++Project/Template_StarterContent/Template_StarterContent.uproject",
 					"-game",
 					"-engine",
 					"-dotnet"

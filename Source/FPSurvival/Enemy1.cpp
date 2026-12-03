@@ -16,7 +16,8 @@ AEnemy1::AEnemy1()
 void AEnemy1::BeginPlay()
 {
 	Super::BeginPlay();
-	
+	Enemy1AIC = Cast<AAIController>(GetController());
+	SeekPlayer();
 }
 
 // Called every frame
@@ -39,4 +40,5 @@ void AEnemy1::SeekPlayer()
     if (!PlayerREF || !Enemy1AIC) return;
 
     Enemy1AIC->MoveToActor(PlayerREF, StoppingDistance);
+	GetWorld()->GetTimerManager().SetTimer(SeekPlayerTH, this, &AEnemy1::SeekPlayer, 0.25f, true);
 }
