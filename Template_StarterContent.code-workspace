@@ -1,0 +1,588 @@
+{
+	"folders": [
+		{
+			"name": "Template_StarterContent",
+			"path": "."
+		},
+		{
+			"name": "UE5",
+			"path": "/Users/Shared/Epic Games/UE_5.8"
+		}
+	],
+	"settings": {
+		"js/ts.tsc.autoDetect": "off",
+		"npm.autoDetect": "off",
+		"terminal.integrated.env.osx": {
+			"PATH": "/Users/Shared/Epic Games/UE_5.8/Engine/Binaries/ThirdParty/DotNet/10.0/mac-arm64:${env:PATH}",
+			"DOTNET_ROOT": "/Users/Shared/Epic Games/UE_5.8/Engine/Binaries/ThirdParty/DotNet/10.0/mac-arm64",
+			"DOTNET_HOST_PATH": "/Users/Shared/Epic Games/UE_5.8/Engine/Binaries/ThirdParty/DotNet/10.0/mac-arm64/dotnet",
+			"DOTNET_MULTILEVEL_LOOKUP": "0",
+			"DOTNET_ROLL_FORWARD": "LatestMajor"
+		}
+	},
+	"extensions": {
+		"recommendations": [
+			"ms-vscode.cpptools",
+			"ms-dotnettools.csharp"
+		]
+	},
+	"tasks": {
+		"version": "2.0.0",
+		"tasks": [
+			{
+				"label": "FPSurvival Mac Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"FPSurvival",
+					"Mac",
+					"Debug",
+					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Users/Shared/Epic Games/UE_5.8"
+				}
+			},
+			{
+				"label": "FPSurvival Mac Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"FPSurvival",
+					"Mac",
+					"Debug",
+					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"FPSurvival Mac Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/Users/Shared/Epic Games/UE_5.8"
+				}
+			},
+			{
+				"label": "FPSurvival Mac Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"FPSurvival",
+					"Mac",
+					"Debug",
+					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Users/Shared/Epic Games/UE_5.8"
+				}
+			},
+			{
+				"label": "FPSurvival Mac DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"FPSurvival",
+					"Mac",
+					"DebugGame",
+					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Users/Shared/Epic Games/UE_5.8"
+				}
+			},
+			{
+				"label": "FPSurvival Mac DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"FPSurvival",
+					"Mac",
+					"DebugGame",
+					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"FPSurvival Mac DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/Users/Shared/Epic Games/UE_5.8"
+				}
+			},
+			{
+				"label": "FPSurvival Mac DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"FPSurvival",
+					"Mac",
+					"DebugGame",
+					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Users/Shared/Epic Games/UE_5.8"
+				}
+			},
+			{
+				"label": "FPSurvival Mac Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"FPSurvival",
+					"Mac",
+					"Development",
+					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Users/Shared/Epic Games/UE_5.8"
+				}
+			},
+			{
+				"label": "FPSurvival Mac Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"FPSurvival",
+					"Mac",
+					"Development",
+					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"FPSurvival Mac Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/Users/Shared/Epic Games/UE_5.8"
+				}
+			},
+			{
+				"label": "FPSurvival Mac Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"FPSurvival",
+					"Mac",
+					"Development",
+					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Users/Shared/Epic Games/UE_5.8"
+				}
+			},
+			{
+				"label": "FPSurvival Mac Test Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"FPSurvival",
+					"Mac",
+					"Test",
+					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Users/Shared/Epic Games/UE_5.8"
+				}
+			},
+			{
+				"label": "FPSurvival Mac Test Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"FPSurvival",
+					"Mac",
+					"Test",
+					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"FPSurvival Mac Test Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/Users/Shared/Epic Games/UE_5.8"
+				}
+			},
+			{
+				"label": "FPSurvival Mac Test Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"FPSurvival",
+					"Mac",
+					"Test",
+					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Users/Shared/Epic Games/UE_5.8"
+				}
+			},
+			{
+				"label": "FPSurvival Mac Shipping Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"FPSurvival",
+					"Mac",
+					"Shipping",
+					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Users/Shared/Epic Games/UE_5.8"
+				}
+			},
+			{
+				"label": "FPSurvival Mac Shipping Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"FPSurvival",
+					"Mac",
+					"Shipping",
+					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"FPSurvival Mac Shipping Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/Users/Shared/Epic Games/UE_5.8"
+				}
+			},
+			{
+				"label": "FPSurvival Mac Shipping Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"FPSurvival",
+					"Mac",
+					"Shipping",
+					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Users/Shared/Epic Games/UE_5.8"
+				}
+			},
+			{
+				"label": "FPSurvivalEditor Mac Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"FPSurvivalEditor",
+					"Mac",
+					"Debug",
+					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Users/Shared/Epic Games/UE_5.8"
+				}
+			},
+			{
+				"label": "FPSurvivalEditor Mac Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"FPSurvivalEditor",
+					"Mac",
+					"Debug",
+					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"FPSurvivalEditor Mac Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/Users/Shared/Epic Games/UE_5.8"
+				}
+			},
+			{
+				"label": "FPSurvivalEditor Mac Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"FPSurvivalEditor",
+					"Mac",
+					"Debug",
+					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Users/Shared/Epic Games/UE_5.8"
+				}
+			},
+			{
+				"label": "FPSurvivalEditor Mac DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"FPSurvivalEditor",
+					"Mac",
+					"DebugGame",
+					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Users/Shared/Epic Games/UE_5.8"
+				}
+			},
+			{
+				"label": "FPSurvivalEditor Mac DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"FPSurvivalEditor",
+					"Mac",
+					"DebugGame",
+					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"FPSurvivalEditor Mac DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/Users/Shared/Epic Games/UE_5.8"
+				}
+			},
+			{
+				"label": "FPSurvivalEditor Mac DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"FPSurvivalEditor",
+					"Mac",
+					"DebugGame",
+					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Users/Shared/Epic Games/UE_5.8"
+				}
+			},
+			{
+				"label": "FPSurvivalEditor Mac Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"FPSurvivalEditor",
+					"Mac",
+					"Development",
+					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Users/Shared/Epic Games/UE_5.8"
+				}
+			},
+			{
+				"label": "FPSurvivalEditor Mac Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"FPSurvivalEditor",
+					"Mac",
+					"Development",
+					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"FPSurvivalEditor Mac Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/Users/Shared/Epic Games/UE_5.8"
+				}
+			},
+			{
+				"label": "FPSurvivalEditor Mac Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"FPSurvivalEditor",
+					"Mac",
+					"Development",
+					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Users/Shared/Epic Games/UE_5.8"
+				}
+			}
+		]
+	},
+	"launch": {
+		"version": "0.2.0",
+		"configurations": [
+			{
+				"name": "Launch FPSurvival (Debug)",
+				"request": "launch",
+				"program": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Binaries/Mac/UnrealGame-Mac-Debug.app/Contents/MacOS/UnrealGame-Mac-Debug",
+				"preLaunchTask": "FPSurvival Mac Debug Build",
+				"args": [
+				],
+				"cwd": "/Users/Shared/Epic Games/UE_5.8",
+				"type": "lldb"
+			},
+			{
+				"name": "Launch FPSurvival (DebugGame)",
+				"request": "launch",
+				"program": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Binaries/Mac/UnrealGame-Mac-DebugGame.app/Contents/MacOS/UnrealGame-Mac-DebugGame",
+				"preLaunchTask": "FPSurvival Mac DebugGame Build",
+				"args": [
+				],
+				"cwd": "/Users/Shared/Epic Games/UE_5.8",
+				"type": "lldb"
+			},
+			{
+				"name": "Launch FPSurvival (Development)",
+				"request": "launch",
+				"program": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Binaries/Mac/UnrealGame.app/Contents/MacOS/UnrealGame",
+				"preLaunchTask": "FPSurvival Mac Development Build",
+				"args": [
+				],
+				"cwd": "/Users/Shared/Epic Games/UE_5.8",
+				"type": "lldb"
+			},
+			{
+				"name": "Launch FPSurvival (Test)",
+				"request": "launch",
+				"program": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Binaries/Mac/UnrealGame-Mac-Test.app/Contents/MacOS/UnrealGame-Mac-Test",
+				"preLaunchTask": "FPSurvival Mac Test Build",
+				"args": [
+				],
+				"cwd": "/Users/Shared/Epic Games/UE_5.8",
+				"type": "lldb"
+			},
+			{
+				"name": "Launch FPSurvival (Shipping)",
+				"request": "launch",
+				"program": "/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Binaries/Mac/UnrealGame-Mac-Shipping.app/Contents/MacOS/UnrealGame-Mac-Shipping",
+				"preLaunchTask": "FPSurvival Mac Shipping Build",
+				"args": [
+				],
+				"cwd": "/Users/Shared/Epic Games/UE_5.8",
+				"type": "lldb"
+			},
+			{
+				"name": "Launch FPSurvivalEditor (Debug)",
+				"request": "launch",
+				"program": "/Users/Shared/Epic Games/UE_5.8/Engine/Binaries/Mac/UnrealEditor-Mac-Debug.app/Contents/MacOS/UnrealEditor-Mac-Debug",
+				"preLaunchTask": "FPSurvivalEditor Mac Debug Build",
+				"args": [
+					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject"
+				],
+				"cwd": "/Users/Shared/Epic Games/UE_5.8",
+				"type": "lldb"
+			},
+			{
+				"name": "Launch FPSurvivalEditor (DebugGame)",
+				"request": "launch",
+				"program": "/Users/Shared/Epic Games/UE_5.8/Engine/Binaries/Mac/UnrealEditor-Mac-DebugGame.app/Contents/MacOS/UnrealEditor-Mac-DebugGame",
+				"preLaunchTask": "FPSurvivalEditor Mac DebugGame Build",
+				"args": [
+					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject"
+				],
+				"cwd": "/Users/Shared/Epic Games/UE_5.8",
+				"type": "lldb"
+			},
+			{
+				"name": "Launch FPSurvivalEditor (Development)",
+				"request": "launch",
+				"program": "/Users/Shared/Epic Games/UE_5.8/Engine/Binaries/Mac/UnrealEditor.app/Contents/MacOS/UnrealEditor",
+				"preLaunchTask": "FPSurvivalEditor Mac Development Build",
+				"args": [
+					"/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject"
+				],
+				"cwd": "/Users/Shared/Epic Games/UE_5.8",
+				"type": "lldb"
+			},
+			{
+				"name": "Generate Project Files",
+				"type": "coreclr",
+				"request": "launch",
+				"preLaunchTask": "UnrealBuildTool Mac Development Build",
+				"program": "/Users/Shared/Epic Games/UE_5.8/Engine/Build/BatchFiles/RunUBT.sh",
+				"args": [
+					"-projectfiles",
+					"-vscode",
+					"-project=/Users/brodenclark/Desktop/Classes/DIG470/C++/Template_StarterContent/Template_StarterContent.uproject",
+					"-game",
+					"-engine",
+					"-dotnet"
+				],
+				"env": {
+					"PATH": "/Users/Shared/Epic Games/UE_5.8/Engine/Binaries/ThirdParty/DotNet/10.0/mac-arm64:${env:PATH}",
+					"DOTNET_ROOT": "/Users/Shared/Epic Games/UE_5.8/Engine/Binaries/ThirdParty/DotNet/10.0/mac-arm64",
+					"DOTNET_HOST_PATH": "/Users/Shared/Epic Games/UE_5.8/Engine/Binaries/ThirdParty/DotNet/10.0/mac-arm64/dotnet",
+					"DOTNET_MULTILEVEL_LOOKUP": "0",
+					"DOTNET_ROLL_FORWARD": "LatestMajor"
+				},
+				"console": "internalConsole",
+				"internalConsoleOptions": "openOnSessionStart",
+				"stopAtEntry": false,
+				"cwd": "/Users/Shared/Epic Games/UE_5.8"
+			}
+		]
+	}
+}

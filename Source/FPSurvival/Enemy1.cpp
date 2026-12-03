@@ -1,0 +1,42 @@
+//Enemy1.cpp
+#include "Enemy1.h"
+#include "FPSurvivalCharacter.h"
+#include "AIController.h"
+#include "Navigation/PathFollowingComponent.h"
+
+// Sets default values
+AEnemy1::AEnemy1()
+{
+ 	// Set this character to call Tick() every frame.  You can turn this off to improve performance if you don't need it.
+	PrimaryActorTick.bCanEverTick = true;
+
+}
+
+// Called when the game starts or when spawned
+void AEnemy1::BeginPlay()
+{
+	Super::BeginPlay();
+	
+}
+
+// Called every frame
+void AEnemy1::Tick(float DeltaTime)
+{
+	Super::Tick(DeltaTime);
+
+}
+
+// Called to bind functionality to input
+void AEnemy1::SetupPlayerInputComponent(UInputComponent* PlayerInputComponent)
+{
+	Super::SetupPlayerInputComponent(PlayerInputComponent);
+
+}
+
+void AEnemy1::SeekPlayer()
+{
+    // Your seek logic here, e.g.:
+    if (!PlayerREF || !Enemy1AIC) return;
+
+    Enemy1AIC->MoveToActor(PlayerREF, StoppingDistance);
+}
