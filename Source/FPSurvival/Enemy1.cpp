@@ -36,9 +36,14 @@ void AEnemy1::SetupPlayerInputComponent(UInputComponent* PlayerInputComponent)
 
 void AEnemy1::SeekPlayer()
 {
-    // Your seek logic here, e.g.:
-    if (!PlayerREF || !Enemy1AIC) return;
-
-    Enemy1AIC->MoveToActor(PlayerREF, StoppingDistance);
-	GetWorld()->GetTimerManager().SetTimer(SeekPlayerTH, this, &AEnemy1::SeekPlayer, 0.25f, true);
+    GetWorld()->GetTimerManager().SetTimer(SeekPlayerTH, this, &AEnemy1::SeekPlayer, 0.25f, true);
+	if (PlayerREF)
+	{
+		Enemy1AIC->MoveToLocation(PlayerREF->GetActorLocation(), StoppingDistance, true);
+	}
+	else
+	{
+		PlayerREF = Cast<AFPSurvivalCharacter>(GetWorld()->GetFirstPlayerController()->GetCharacter());
+		SeekPlayer();
+	}
 }
